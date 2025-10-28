@@ -23,7 +23,7 @@
     "website": "art-craft-science"
   },
   "course_title": "Art, Craft, Science",
-  "hide_download": true,
+  "hide_download": false,
   "mit_learn_topics": [],
   "course_description": "This course examines how people learn, practice, and evaluate traditional and contemporary craft techniques. Social science theories of design, embodiment, apprenticeship learning, skill, labor, expertise, and tacit knowledge are used to explore distinctions among art, craft, and science. It also discusses the commoditization of craft into market goods, collectible art, and tourism industries. Ethnographic and historical case studies include textiles, Shaker furniture, glassblowing, quilting, cheesemaking, industrial design, home and professional cooking, factory and laboratory work, CAD/CAM. Demonstrations, optional field trips, and/or hands-on craft projects may be included.",
   "department_numbers": [
@@ -32,7 +32,6 @@
   ],
   "extra_course_numbers": "STS.074J",
   "primary_course_number": "21A.501J",
-  "hide_download_original": false,
   "learning_resource_types": [
     "Activity Assignments",
     "Readings"
